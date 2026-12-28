@@ -1,0 +1,11 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local SQLite database
+helpdesk.db
+
+# Virtual environments
+venv/
+.venv/
